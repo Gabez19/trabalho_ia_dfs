@@ -1,0 +1,6 @@
+DFS recursivo, ordem de visita: 0 1 3 4 5 6
+DFS recursivo, caminho: 0 1 3 4 5 6
+expansoes=6 arestas_exploradas=5
+DFS iterativo, ordem de visita: 0 1 2 6
+DFS iterativo, caminho: 0 1 2 6
+expansoes=4 arestas_exploradas=5

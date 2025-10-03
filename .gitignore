@@ -1,0 +1,50 @@
+# Arquivos e pastas do Android Studio/SDK
+*.iml
+.gradle/
+.local/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+.idea/
+*.apk
+*.ap_
+*.dex
+*.class
+*.log
+*.keystore
+*.jks
+
+# Pastas do sistema Android
+android/
+*.ini
+*.lock
+*.pub
+
+# Arquivos de configuração do VS Code
+.vscode/
+
+# Arquivos do sistema operacional
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Pastas comuns do Windows
+$RECYCLE.BIN/
+System Volume Information/
+
+# Node.js (se usar)
+node_modules/
+
+# Python (se usar)
+__pycache__/
+*.pyc
+
+# Outros
+.DS_Store
